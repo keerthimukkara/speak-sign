@@ -1,0 +1,3 @@
+# Generated sign keypoints (.npy files) are stored here
+# Run: python sign_generator.py --all
+# to generate all sign keypoints from fullset.h5 model

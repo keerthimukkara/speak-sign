@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+flask_app/flan-t5-customm/
+*.h5
+flask_app/flan-t5-customm/
+*.h5
